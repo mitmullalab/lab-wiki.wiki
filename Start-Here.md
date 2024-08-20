@@ -30,3 +30,20 @@ inherent.
 * We can cultivate taste by articulating it repeatedly with feedback.
 * At some point after a process of cultivation, you realize that your taste is something that is unique to yourself.
 * Need to be especially wary of the early instincts!
+
+# PhD Roadmap
+## Lab's Research Statement
+We believe that **the current factorization of disciplines is ill-suited for
+what we need for the next generation of cutting-edge research**.
+* The path to the research frontier in the upcoming generation is not a simple linear one of mastering one specific sub-domain.
+
+## Core Skills
+1. Elements of computing
+* E.g., optimization, algorithms, data structures, complexity, etc.
+2. Econometrics and statistics (theoretical)
+3. Empirical work (the "messiness" of empirical research)
+4. Psychology and behavioral sciences
+5. Engineering (the ability to build stuff)
+6. How to interact with the real world
+* Economics (principled deep understanding of the real world).
+* A practical set of know-hows around how to navigate the real world (e.g., RCTs).
