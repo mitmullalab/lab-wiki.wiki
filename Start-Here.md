@@ -47,3 +47,29 @@ what we need for the next generation of cutting-edge research**.
 6. How to interact with the real world
 * Economics (principled deep understanding of the real world).
 * A practical set of know-hows around how to navigate the real world (e.g., RCTs).
+
+Note that deep learning can be a subset of any of these core skills depending on the lens you look at it through.
+
+## Course Selection
+When choosing which courses to take, differentiate between the three goals:
+1. **Really** understand (at an A+ level) and master one of the core skills
+in the list.
+* The means are more important than the ends.
+* The goal is to exercise the muscles required to really become an
+expert at an intuitive level.
+* E.g., if you take an economics course on some topic, the topic
+itself may be of secondary importance to the muscles built in the
+process of understanding the topic.
+2. Exposure to new ideas.
+* Treat it like a buffet.
+* The level of care and intensity will be different to the first goal.
+3. Achieve minimum competency for all the core skills.
+
+The goal is to get to A+ mastery level in two core skills by the end of year two.
+* The motivation for this goal is that when faced with two powerful “incompatible” core skills at an intuitive level, there is an opportunity to create something new.
+* People in the CS department in general under-take classes.
+* The whole process is to figure out the “floor” of the minimum number
+of courses to take, and not the ceiling, so whatever else that I would
+like to add for fun, I can do so!
+* Most (young) CS people are really smart but lack this fundamental
+awareness of context outside of their narrow sub-field.
