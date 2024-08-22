@@ -32,6 +32,15 @@ inherent.
 * At some point after a process of cultivation, you realize that your taste is something that is unique to yourself.
 * Need to be especially wary of the early instincts!
 
+## Creativity in Research
+There are two kinds of know-how in research. Over time, the objective is that these two tracks of creativity in research will meet.
+1. The development and execution of an idea (e.g., producing a paper).
+* There is a lot of room for creativity here.
+* At some point, it will be a good practice to submit a paper in every conference cycle.
+2. The issue of taste and cultivating initial ideas.
+* Especially at the beginning of working on a research project, it is important to ask questions like why that project was picked or why other ideas may have been discarded.
+* Write down the ideas that you have in a notebook.
+
 # PhD Roadmap
 ## Lab's Research Statement
 We believe that **the current factorization of disciplines is ill-suited for
@@ -76,12 +85,3 @@ of courses to take, and not the ceiling, so whatever else that you would
 like to add for fun, you can do so!
 * Most (young) CS people are really smart but lack this fundamental
 awareness of context outside of their narrow sub-field.
-
-## Creativity in Research
-There are two kinds of know-how in research. Over time, the objective is that these two tracks of creativity in research will meet.
-1. The development and execution of an idea (e.g., producing a paper).
-* There is a lot of room for creativity here.
-* At some point, it will be a good practice to submit a paper in every conference cycle.
-2. The issue of taste and cultivating initial ideas.
-* Especially at the beginning of working on a research project, it is important to ask questions like why that project was picked or why other ideas may have been discarded.
-* Write down the ideas that you have in a notebook.
