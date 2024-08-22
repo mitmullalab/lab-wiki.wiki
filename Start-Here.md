@@ -65,6 +65,7 @@ process of understanding the topic.
 2. Exposure to new ideas.
 * Treat it like a buffet.
 * The level of care and intensity will be different to the first goal.
+* Swim upstream. Focus on learning the core way of thinking about a problem. Learn the fundamentals, aesthetics, and underlying structure of approaching problems in these domains.
 3. Achieve minimum competency for all the core skills.
 
 The goal is to get to A+ mastery level in two core skills by the end of year two.
@@ -77,11 +78,10 @@ like to add for fun, you can do so!
 awareness of context outside of their narrow sub-field.
 
 ## Creativity in Research
-There are two kinds of know-how in research.
+There are two kinds of know-how in research. Over time, the objective is that these two tracks of creativity in research will meet.
 1. The development and execution of an idea (e.g., producing a paper).
 * There is a lot of room for creativity here.
 * At some point, it will be a good practice to submit a paper in every conference cycle.
 2. The issue of taste and cultivating initial ideas.
 * Especially at the beginning of working on a research project, it is important to ask questions like why that project was picked or why other ideas may have been discarded.
 * Write down the ideas that you have in a notebook.
-Over time, the objective is that these two tracks of creativity in research will meet.
