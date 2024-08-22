@@ -1,27 +1,28 @@
 # Big Picture for the PhD
 ## Goals for the PhD:
-1. Produce a thesis that I’m really proud of and that prepares me for
-the next stage of my career (e.g., faculty job market).
-2. End up in a position where I am a leader in a sub-discipline.
-* Become a leader of a sub-field: much deeper understanding
-in something than most everybody else.
-* Develop extraordinary background skills to “feel” like an expert
-in the subject matter.
-* Develop enough depth of understanding to generate the new fron-
-tier.
+1. Produce a thesis that you are really proud of and that prepares you for
+the next stage of your career (e.g., faculty job market).
+2. End up in a position where you are a leader in a sub-discipline.
+* Become a leader of a sub-field. Cultivate a much deeper understanding
+in your subject matter than most everybody else.
+* Develop the extraordinary background skills necessary to “feel” like an expert
+in your subject matter.
+* Develop enough depth of understanding to generate the new frontier of insights.
 3. Develop a sense of bigger picture for the team (in Sendhil’s lab) and
 an appreciation for what the bigger team is working on.
 * The research lab is currently focusing on really interesting things
 that are happening at the intersection of algorithms, models
 of people, and models of science.
-* Work in progress, but the curent vision for the lab is: what do
+* Work in progress, but the current vision for the lab is: what do
 we think the future of computing looks like?
 * E.g., read Vannevar Bush’s 1954 ["Some Things We Don't Know"](https://ricehistorycorner.com/wp-content/uploads/2020/04/Vannevar-Bush-Rice-Address.pdf).
 * Develop a vision of the future that is more compatible and
 aligned with what we can realistically achieve.
+* Understand your relation to the broader mission of the group.
+
 4. Meta-cognitive goals.
 * Learn how to “think better”.
-* Develop a “taste” for research.
+* Cultivate a “taste” for research.
 
 ## On Research "Taste"
 * Most people think that taste is something that is fixed and
@@ -44,7 +45,7 @@ what we need for the next generation of cutting-edge research**.
 3. Empirical work (the "messiness" of empirical research)
 4. Psychology and behavioral sciences
 5. Engineering (the ability to build stuff)
-6. How to interact with the real world
+6. Know-how about interacting with the real world
 * Economics (principled deep understanding of the real world).
 * A practical set of know-hows around how to navigate the real world (e.g., RCTs).
 
@@ -52,7 +53,7 @@ Note that deep learning can be a subset of any of these core skills depending on
 
 ## Course Selection
 When choosing which courses to take, differentiate between the three goals:
-1. **Really** understand (at an A+ level) and master one of the core skills
+1. **Really** understand (at an A+ level) and master two of the core skills
 in the list.
 * The means are more important than the ends.
 * The goal is to exercise the muscles required to really become an
@@ -70,7 +71,17 @@ The goal is to get to A+ mastery level in two core skills by the end of year two
 * The motivation for this goal is that when faced with two powerful “incompatible” core skills at an intuitive level, there is an opportunity to create something new.
 * People in the CS department in general under-take classes.
 * The whole process is to figure out the “floor” of the minimum number
-of courses to take, and not the ceiling, so whatever else that I would
-like to add for fun, I can do so!
+of courses to take, and not the ceiling, so whatever else that you would
+like to add for fun, you can do so!
 * Most (young) CS people are really smart but lack this fundamental
 awareness of context outside of their narrow sub-field.
+
+## Creativity in Research
+There are two kinds of know-how in research.
+1. The development and execution of an idea (e.g., producing a paper).
+* There is a lot of room for creativity here.
+* At some point, it will be a good practice to submit a paper in every conference cycle.
+2. The issue of taste and cultivating initial ideas.
+* Especially at the beginning of working on a research project, it is important to ask questions like why that project was picked or why other ideas may have been discarded.
+* Write down the ideas that you have in a notebook.
+Over time, the objective is that these two tracks of creativity in research will meet.
