@@ -60,6 +60,7 @@ expert at an intuitive level.
 * E.g., if you take an economics course on some topic, the topic
 itself may be of secondary importance to the muscles built in the
 process of understanding the topic.
+* Try to take away **timeless lessons** from each of the course that you take.
 2. Exposure to new ideas.
 * Treat it like a buffet.
 * The level of care and intensity will be different to the first goal.
