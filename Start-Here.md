@@ -49,7 +49,11 @@ what we need for the next generation of cutting-edge research**.
 
 ## Core Skills
 1. Elements of computing
-* E.g., optimization, algorithms, data structures, complexity, etc.
+* Optimization
+* Algorithms, data structures, and complexity
+* NLP
+* Computer vision
+* HCI
 2. Econometrics and statistics (theoretical)
 3. Empirical work (the "messiness" of empirical research)
 4. Psychology and behavioral sciences
